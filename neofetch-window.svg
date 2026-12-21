@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Linux terminal window running neofetch for Amit Sarkar">
+  <defs>
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#89dceb"/>
+      <stop offset="50%" stop-color="#89b4fa"/>
+      <stop offset="100%" stop-color="#cba6f7"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#181825"/>
+      <stop offset="100%" stop-color="#11111b"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e2e"/>
+      <stop offset="100%" stop-color="#181825"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono {
+        font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "SF Mono", Consolas, ui-monospace, monospace;
+        font-size: 13.5px;
+      }
+      .title {
+        font-family: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+        font-size: 12.5px;
+        fill: #a6adc8;
+      }
+      .ascii {
+        font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, ui-monospace, monospace;
+        font-size: 13.5px;
+        font-weight: 700;
+        fill: url(#asciiGrad);
+        white-space: pre;
+      }
+      .key {
+        fill: #89b4fa;
+        font-weight: 700;
+      }
+      .val {
+        fill: #cdd6f4;
+      }
+      .dim {
+        fill: #6c7086;
+      }
+      .green {
+        fill: #a6e3a1;
+        font-weight: 700;
+      }
+      .mauve {
+        fill: #cba6f7;
+        font-weight: 700;
+      }
+      .peach {
+        fill: #fab387;
+      }
+      .cyan {
+        fill: #89dceb;
+      }
+      .cursor {
+        fill: #f5e0dc;
+        animation: blink 1.1s steps(1, end) infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+    <clipPath id="winClip">
+      <rect x="12" y="10" width="876" height="418" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer subtle glow / border -->
+  <rect x="12" y="10" width="876" height="418" rx="14" ry="14" fill="url(#bodyGrad)" stroke="#313244" stroke-width="1.5"/>
+
+  <g clip-path="url(#winClip)">
+    <!-- Window Title Bar (Linux GTK / Kitty style) -->
+    <rect x="12" y="10" width="876" height="40" fill="url(#titleGrad)"/>
+    <line x1="12" y1="50" x2="888" y2="50" stroke="#313244" stroke-width="1"/>
+
+    <!-- Window Controls -->
+    <circle cx="38" cy="30" r="6" fill="#f38ba8"/>
+    <circle cx="58" cy="30" r="6" fill="#f9e2af"/>
+    <circle cx="78" cy="30" r="6" fill="#a6e3a1"/>
+
+    <!-- Window Title -->
+    <text x="450" y="34" text-anchor="middle" class="title">amit@linux-box — zsh — 104×26</text>
+
+    <!-- Subtle right-side tiling badge -->
+    <rect x="814" y="21" width="54" height="18" rx="4" fill="#313244"/>
+    <text x="841" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#9399b2">tty1</text>
+
+    <!-- Command Prompt -->
+    <text x="36" y="82" class="mono">
+      <tspan class="green">amit@linux-box</tspan><tspan class="dim">:</tspan><tspan class="key">~</tspan><tspan class="dim">$</tspan>
+      <tspan class="val"> neofetch --profile</tspan>
+    </text>
+
+    <!-- Left ASCII Art (Arch-inspired Geometric A) -->
+    <g filter="url(#glow)">
+      <text x="38" y="122" class="ascii" xml:space="preserve">          /\          </text>
+      <text x="38" y="140" class="ascii" xml:space="preserve">         /  \         </text>
+      <text x="38" y="158" class="ascii" xml:space="preserve">        /\   \        </text>
+      <text x="38" y="176" class="ascii" xml:space="preserve">       /      \       </text>
+      <text x="38" y="194" class="ascii" xml:space="preserve">      /   ,,   \      </text>
+      <text x="38" y="212" class="ascii" xml:space="preserve">     /   |  |  -\     </text>
+      <text x="38" y="230" class="ascii" xml:space="preserve">    /_-''    ''-_\    </text>
+      <text x="38" y="260" class="mono" fill="#6c7086" xml:space="preserve">   ╭────────────────╮ </text>
+      <text x="38" y="280" class="mono" fill="#cdd6f4" xml:space="preserve">   │  <tspan class="mauve">AMIT</tspan><tspan fill="#6c7086"> :: </tspan><tspan class="cyan">DEV</tspan><tspan fill="#cdd6f4">   │ </tspan></text>
+      <text x="38" y="300" class="mono" fill="#6c7086" xml:space="preserve">   ╰────────────────╯ </text>
+    </g>
+
+    <!-- Subtle Vertical Divider -->
+    <line x1="268" y1="104" x2="268" y2="372" stroke="#313244" stroke-width="1" stroke-dasharray="3,3"/>
+
+    <!-- Right Info Column -->
+    <text x="294" y="118" class="mono">
+      <tspan class="mauve">amit</tspan><tspan class="dim">@</tspan><tspan class="cyan" font-weight="700">amitskr</tspan>
+    </text>
+    <text x="294" y="136" class="mono dim">──────────────────────────────────────────────────────</text>
+
+    <text x="294" y="158" class="mono"><tspan class="key">OS</tspan><tspan class="dim">          : </tspan><tspan class="val">Linux (Arch · Ubuntu) x86_64</tspan></text>
+    <text x="294" y="180" class="mono"><tspan class="key">Host</tspan><tspan class="dim">        : </tspan><tspan class="val">Gurugram, India</tspan></text>
+    <text x="294" y="202" class="mono"><tspan class="key">Role</tspan><tspan class="dim">        : </tspan><tspan class="val">Software Engineer &amp; Systems Builder</tspan></text>
+    <text x="294" y="224" class="mono"><tspan class="key">Kernel</tspan><tspan class="dim">      : </tspan><tspan class="val">coffee-6.x-lts</tspan></text>
+    <text x="294" y="246" class="mono"><tspan class="key">Shell</tspan><tspan class="dim">       : </tspan><tspan class="val">zsh + git + dark-mode</tspan></text>
+    <text x="294" y="268" class="mono"><tspan class="key">Languages</tspan><tspan class="dim">   : </tspan><tspan class="val">Rust · Python · Java · JS · C++ · Dart · SQL</tspan></text>
+    <text x="294" y="290" class="mono"><tspan class="key">Stack</tspan><tspan class="dim">       : </tspan><tspan class="val">React · Angular · Android · Flutter · AWS · Docker</tspan></text>
+    <text x="294" y="312" class="mono"><tspan class="key">Education</tspan><tspan class="dim">   : </tspan><tspan class="val">B.E. Computer Science &amp; Engineering</tspan></text>
+    <text x="294" y="334" class="mono"><tspan class="key">Interests</tspan><tspan class="dim">   : </tspan><tspan class="val">Anime · Gaming · Travel · Reading</tspan></text>
+    <text x="294" y="356" class="mono"><tspan class="key">Contact</tspan><tspan class="dim">     : </tspan><tspan class="peach">amitskr6@gmail.com</tspan></text>
+
+    <!-- Catppuccin Mocha Color Palette Swatches -->
+    <g transform="translate(294, 372)">
+      <rect x="0" y="0" width="28" height="14" rx="2" fill="#45475a"/>
+      <rect x="30" y="0" width="28" height="14" rx="2" fill="#f38ba8"/>
+      <rect x="60" y="0" width="28" height="14" rx="2" fill="#a6e3a1"/>
+      <rect x="90" y="0" width="28" height="14" rx="2" fill="#f9e2af"/>
+      <rect x="120" y="0" width="28" height="14" rx="2" fill="#89b4fa"/>
+      <rect x="150" y="0" width="28" height="14" rx="2" fill="#cba6f7"/>
+      <rect x="180" y="0" width="28" height="14" rx="2" fill="#89dceb"/>
+      <rect x="210" y="0" width="28" height="14" rx="2" fill="#cdd6f4"/>
+    </g>
+
+    <!-- Bottom Prompt with Blinking Cursor -->
+    <text x="36" y="408" class="mono">
+      <tspan class="green">amit@linux-box</tspan><tspan class="dim">:</tspan><tspan class="key">~</tspan><tspan class="dim">$</tspan>
+    </text>
+    <rect x="183" y="395" width="8.5" height="16" rx="1" class="cursor"/>
+  </g>
+</svg>
