@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img width="100%" src="https://ghchart.rshah.org/89b4fa/amitskr" alt="Contribution Graph" />
+      <img width="100%" src="./contribution-graph.svg" alt="Contribution Graph" />
     </td>
   </tr>
 </table>
