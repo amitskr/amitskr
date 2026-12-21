@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amitskr&bg_color=1e1e2e&color=cdd6f4&line=89b4fa&point=cba6f7&area=true&area_color=313244&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitskr&theme=catppuccin_mocha" alt="Contribution Graph" />
     </td>
   </tr>
 </table>
