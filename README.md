@@ -74,13 +74,13 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/amitskr/Hisaab.ai">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=Hisaab.ai&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="Hisaab.ai" />
+      <a href="https://github.com/amitskr/RustTube">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=RustTube&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="RustTube" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/amitskr/RustTube">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=RustTube&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="RustTube" />
+      <a href="https://github.com/amitskr/Hisaab.ai">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=Hisaab.ai&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="Hisaab.ai" />
       </a>
     </td>
   </tr>
