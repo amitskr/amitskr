@@ -52,7 +52,7 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=amitskr&show_icons=true&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4&ring_color=89dceb" alt="GitHub Stats" />
+      <img width="100%" src="./github-stats.svg" alt="GitHub Stats" />
     </td>
     <td align="center" width="50%">
       <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=amitskr&theme=catppuccin-mocha&hide_border=true&background=1e1e2e&stroke=313244&ring=89b4fa&fire=f38ba8&currStreakLabel=89dceb" alt="GitHub Streak" />
@@ -75,24 +75,24 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/amitskr/RustTube">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=RustTube&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="RustTube" />
+        <img width="100%" src="./repos/repo-1.svg" alt="RustTube" />
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/amitskr/Hisaab.ai">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=Hisaab.ai&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="Hisaab.ai" />
+        <img width="100%" src="./repos/repo-2.svg" alt="Hisaab.ai" />
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/amitskr/Swiftmoji">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=Swiftmoji&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="Swiftmoji" />
+        <img width="100%" src="./repos/repo-3.svg" alt="Swiftmoji" />
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/amitskr/SmartDock">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=amitskr&repo=SmartDock&hide_border=true&bg_color=1e1e2e&title_color=89b4fa&icon_color=cba6f7&text_color=cdd6f4" alt="SmartDock" />
+        <img width="100%" src="./repos/repo-4.svg" alt="SmartDock" />
       </a>
     </td>
   </tr>
