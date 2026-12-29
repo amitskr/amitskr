@@ -74,13 +74,13 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/amitskr/RustTube">
-        <img width="100%" src="./repos/repo-1.svg" alt="RustTube" />
+      <a href="https://github.com/amitskr/Hisaab.ai">
+        <img width="100%" src="./repos/repo-1.svg" alt="Hisaab.ai" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/amitskr/Hisaab.ai">
-        <img width="100%" src="./repos/repo-2.svg" alt="Hisaab.ai" />
+      <a href="https://github.com/amitskr/RustTube">
+        <img width="100%" src="./repos/repo-2.svg" alt="RustTube" />
       </a>
     </td>
   </tr>
