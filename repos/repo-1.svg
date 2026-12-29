@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="122" viewBox="0 0 400 122" role="img" aria-label="Hisaab.ai">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="122" viewBox="0 0 400 122" role="img" aria-label="Rustyroll">
   <style>
     .title { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Consolas,monospace; font-size: 15px; font-weight: 700; fill: #89b4fa; }
     .desc { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; font-size: 12.5px; fill: #cdd6f4; }
@@ -10,16 +10,16 @@
   <svg x="20" y="18" width="16" height="16" viewBox="0 0 16 16" fill="#cba6f7">
     <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
   </svg>
-  <text x="44" y="31" class="title">Hisaab.ai</text>
+  <text x="44" y="31" class="title">Rustyroll</text>
   
 
   <!-- Description -->
-  <text x="20" y="57" class="desc"><tspan x="20" dy="0">Money Split and expense manage using AI</tspan></text>
+  <text x="20" y="57" class="desc"><tspan x="20" dy="0">A lightweight, Netflix-inspired Crunchyroll</tspan><tspan x="20" dy="17">desktop client written in Rust.</tspan></text>
 
   <!-- Footer Meta -->
   <g transform="translate(20, 100)">
-    <circle cx="5" cy="-4" r="5" fill="#89b4fa"/>
-    <text x="16" y="0" class="meta">TypeScript</text>
+    <circle cx="5" cy="-4" r="5" fill="#fab387"/>
+    <text x="16" y="0" class="meta">Rust</text>
 
     <g transform="translate(130, -11)">
       <svg width="13" height="13" viewBox="0 0 16 16" fill="#f9e2af">
